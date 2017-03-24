@@ -4,7 +4,7 @@ The function must accept a list of URLs and return a subset of those links that 
 > B) Write a front-end single page app (JavaScript + React*)
 The application must include a form with a single input for a valid URL. Submitting the form will request the URL, and the application must parse the HTML response, generate a list of links contained on the page, and display the list beautifully in the UI.
 
-I chose to combine the two challenges into a single full-stack application using Flask as the backend and React as the frontend. Prior to this exercise, I had not experience with React.
+I chose to combine the two challenges into a single full-stack application using Flask as the backend and React as the frontend. Prior to this exercise, I had no experience with React.
 
 The final solution can be seen running on Heroku: https://linkparser.herokuapp.com
 
